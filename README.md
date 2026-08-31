@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Fernando Caluma 👨‍💻
 
-<!--
-**fernandocaluma/fernandocaluma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Android Developer and passionate about technology.
+### 👀 Currently looking for new opportunities 👀
 
-Here are some ideas to get you started:
+## ⚡ Skills
+- Android Development (Java & Kotlin)
+- Git & GitHub
+- Scrum
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Contact me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernandocaluma/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/fernandocaluma/) 
+
+
