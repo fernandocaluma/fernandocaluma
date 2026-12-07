@@ -1,7 +1,7 @@
 # Hi, I'm Fernando Caluma 👨‍💻
 
 I'm an Android Developer and passionate about technology.
-### 👀 Currently looking for new opportunities 👀
+### Looking for a job opportunity
 
 ## ⚡ Skills
 - Android Development (Kotlin & Java)
