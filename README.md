@@ -8,7 +8,7 @@ I'm an Android Developer and passionate about technology.
 - APIs com Retrofit, Coroutines
 - Git & GitHub
 - SQLite e SQL
-- Jetpack (DataBinding)
+- Jetpack (Android KTX, ViewBinding)
 - Scrum e Kanban
 
 ## 📫 Contact me
